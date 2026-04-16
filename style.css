@@ -1,0 +1,68 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#field {
+  background-color: lightgrey;
+  width: 800px;
+  height: 800px;
+  position: relative;
+  border: 2px solid black;
+  user-select: none;
+}
+
+.cube {
+  background-color: red;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  cursor: grab;
+}
+
+#disconnectbtn {
+  display: none;
+  position: absolute;
+  z-index: 20;
+  padding: 6px 12px;
+  border: 2px solid black;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  background: white;
+}
+
+#color-pick {
+  display: none;
+  position: absolute;
+  z-index: 50;
+  background: white;
+  padding: 12px;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.color-opt {
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  border: 3px solid white;
+}
+
+#red {
+  background-color: red;
+}
+#blue {
+  background-color: blue;
+}
+#black {
+  background-color: black;
+}
